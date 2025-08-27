@@ -26,7 +26,7 @@ gsap.from(".c2",{
   yoyo:true,
 })
 gsap.from(".inner-box",{
-  y:15,
+  
   duration:1,
   stagger:1,
   repeat:-1,
@@ -36,4 +36,5 @@ gsap.from(".brand",{
   y:-20,
   duration:2,
   opacity:0,
+
 })
